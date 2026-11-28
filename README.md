@@ -5,10 +5,10 @@ A Claude Code plugin that builds a `JobSearch/` folder in your Obsidian vault an
 ## Install
 In Claude Code:
 ```
-/plugin marketplace add apandey02/jobsearch
-/plugin install jobsearch@jobsearch
+/plugin marketplace add apandey02/claude-jobsearch
+/plugin install jobsearch@claude-jobsearch
 ```
-Then run `/jobsearch:init` (or say "init JobSearch"). Update later with `/plugin marketplace update jobsearch`.
+Then run `/jobsearch:init` (or say "init JobSearch"). Update later with `/plugin marketplace update claude-jobsearch`.
 
 ## Commands
 - `/jobsearch:init [vault path]`: asks for your vault, target roles, locations, seniority, companies, and optional resume; shows a rundown of options to confirm; connects sources; schedules runs every 6 hours.
