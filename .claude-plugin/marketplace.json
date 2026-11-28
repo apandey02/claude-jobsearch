@@ -1,7 +1,11 @@
 {
-  "name": "jobsearch",
-  "owner": { "name": "apandey02" },
-  "metadata": { "description": "Job search automation for Claude Code and Obsidian." },
+  "name": "claude-jobsearch",
+  "owner": {
+    "name": "apandey02"
+  },
+  "metadata": {
+    "description": "Job search automation for Claude Code and Obsidian."
+  },
   "plugins": [
     {
       "name": "jobsearch",
