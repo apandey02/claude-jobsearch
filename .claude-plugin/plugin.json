@@ -1,0 +1,26 @@
+{
+  "name": "jobsearch",
+  "version": "0.1.0",
+  "description": "Scrapes LinkedIn, Glassdoor, Indeed, and company career pages every 6 hours into Obsidian run notes, and tunes results from your Applied and Did not apply choices.",
+  "author": {
+    "name": "apandey02"
+  },
+  "keywords": [
+    "jobs",
+    "obsidian",
+    "linkedin",
+    "glassdoor",
+    "indeed"
+  ],
+  "mcpServers": {
+    "linkedin": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-linkedin@latest"
+      ],
+      "env": {
+        "UV_HTTP_TIMEOUT": "300"
+      }
+    }
+  }
+}

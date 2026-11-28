@@ -1,0 +1,13 @@
+{
+  "name": "jobsearch",
+  "owner": { "name": "apandey02" },
+  "metadata": { "description": "Job search automation for Claude Code and Obsidian." },
+  "plugins": [
+    {
+      "name": "jobsearch",
+      "source": "./",
+      "description": "Scrapes LinkedIn, Glassdoor, Indeed, and company career pages every 6 hours into Obsidian run notes, and tunes results from your Applied and Did not apply choices.",
+      "version": "0.1.0"
+    }
+  ]
+}
